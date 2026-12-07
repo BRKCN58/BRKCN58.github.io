@@ -2,9 +2,8 @@
 title: LapaGames
 ---
 
-# LapaGames
-
 Bağımsız oyun ve uygulama geliştiricisi. Oyunlarımız ücretsizdir; reklamlar isteğe bağlıdır.
+
 *Independent game and app developer. Our games are free to play; ads are optional.*
 
 ## Oyunlar / Games
